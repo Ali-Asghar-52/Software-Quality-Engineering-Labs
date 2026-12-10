@@ -1,0 +1,5 @@
+First Name: Ali
+Last Name: Asghar
+Email: aliasgharmandasore@gmail.com
+Gender (Male) selected: True
+Mobile Number: 0300123456
